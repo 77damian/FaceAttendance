@@ -1,0 +1,9 @@
+
+target/
+*.class
+
+*.log
+
+# Pliki danych bazy 
+data/
+src/main/resources/model.xml
